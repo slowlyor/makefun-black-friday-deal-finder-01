@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Beacon — Black Friday 2026 deals, checked</title>
+<meta name="description" content="29 real Black Friday and Cyber Monday deals, each checked at its store 24–27 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">Black Friday · 27 Nov 2026 — Cyber Monday 30 Nov</p>
+  <h1>Deal Beacon</h1>
+  <p class="tagline">Real Black Friday deals, checked at the store — and an honest verdict on each one.</p>
+  <p class="stats" id="stats"></p>
+</header>
+
+<main>
+  <section class="controls" aria-label="Find a deal">
+    <div class="row">
+      <label class="search">Search
+        <input id="q" type="search" placeholder="Try “airpods”, “TV”, “laptop”… " autocomplete="off">
+      </label>
+      <label>Category
+        <select id="cat"><option value="All">All categories</option></select>
+      </label>
+      <label>Store
+        <select id="store"><option value="All">All stores</option></select>
+      </label>
+      <label>Min. discount
+        <select id="min">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount</option>
+          <option value="savings">Biggest saving ($)</option>
+          <option value="priceAsc">Price: low to high</option>
+          <option value="priceDesc">Price: high to low</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+    </div>
+    <div class="row row2">
+      <label class="check"><input id="lows" type="checkbox"> New lows only</label>
+      <button id="reset" type="button">Reset filters</button>
+      <p class="count" id="count" aria-live="polite"></p>
+    </div>
+    <div class="chips" id="chips" aria-label="Filter by category"></div>
+  </section>
+
+  <section class="legend" aria-label="How to read a deal">
+    <span><i class="dot verdict-new-low"></i> New low — lowest price reported for this product</span>
+    <span><i class="dot verdict-strong"></i> Strong price — a deep, genuine cut</span>
+    <span><i class="dot verdict-routine"></i> Routine sale — real discount, but small or standard</span>
+  </section>
+
+  <section id="grid" class="grid" aria-live="polite"></section>
+  <p id="empty" class="empty" hidden>No deals match those filters. Try clearing the search or lowering the minimum discount.</p>
+
+  <section class="method">
+    <h2>How these deals were checked</h2>
+    <p>Every deal on this page was read from a deals source that names the store — Benzinga via TradingView, the TrendThread Black Friday diary, Tom's Guide, 9to5Toys, Popular Science, Gizmodo, CNN Underscored, AppleInsider and MacRumors — between 24 and 27 November 2026. Each card names its source and the date the price was checked. Discounts are computed from the two listed prices, so the maths always adds up.</p>
+    <p>The verdict is our own read: <strong>New low</strong> means the source reports the lowest price yet for that product; <strong>Strong price</strong> means a deep cut worth acting on; <strong>Routine sale</strong> means the discount is real but small, or the product's usual holiday price. Where a “was” price looks padded — Amazon raised list prices on some Echo, Fire TV and Kindle devices earlier this year — the card says so.</p>
+    <p id="note"></p>
+    <p class="fine">Deal Beacon is an independent roundup, not affiliated with any store named here. Store links open the store's own listing for that product. Prices move during Black Friday — confirm the price at checkout before you buy.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Deal Beacon · Black Friday 2026 · Built for shoppers, not for the sale.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
